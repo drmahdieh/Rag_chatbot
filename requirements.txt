@@ -1,0 +1,11 @@
+llama-index==0.10.45
+llama-index-llms-litellm
+llama-index-embeddings-huggingface
+
+fastapi
+uvicorn
+requests
+beautifulsoup4
+
+sentence-transformers
+transformers
